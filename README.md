@@ -1,0 +1,2 @@
+# company-notice
+hackerthon notice
